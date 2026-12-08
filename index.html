@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Casa Oliva: cocina mediterránea, ingredientes frescos y experiencias memorables.">
+    <meta name="author" content="Casa Oliva">
+    <meta property="og:title" content="Casa Oliva | Cocina Mediterránea">
+    <meta property="og:description" content="Ingredientes frescos, sabores auténticos y momentos para compartir.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#F5F2EA">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>Casa Oliva | Cocina Mediterránea</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <nav class="navbar">
+            <a href="#inicio" class="logo">CASA OLIVA<span>.</span></a>
+
+            <button class="menu-toggle" aria-label="Abrir menú"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">COCINA MEDITERRÁNEA</p>
+
+                <h1>El placer de<br>comer bien.</h1>
+
+                <p>
+                    Ingredientes frescos, sabores auténticos
+                    y momentos para compartir.
+                </p>
+
+                <a href="#menu" class="btn-primary">
+                    DESCUBRE NUESTRO MENÚ
+                </a>
+            </div>
+        </section>
+
+        <!-- NOSOTROS -->
+        <section id="nosotros" class="about">
+            <p class="eyebrow">NUESTRA ESENCIA</p>
+            <h2>Una mesa, mil historias.</h2>
+            <p>
+                En Casa Oliva celebramos la buena comida,
+                los ingredientes naturales y el placer
+                de compartir.
+            </p>
+        </section>
+
+        <!-- MENÚ -->     
+        <section id="menu" class="menu-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">NUESTRA SELECCIÓN</p>
+
+                <h2>Sabores que inspiran.</h2>
+
+                <p class="section-description">
+                    Ingredientes seleccionados y preparaciones
+                    que celebran la cocina mediterránea.
+                </p>
+            </div>
+
+            <div class="menu-grid" id="menu-grid"></div>
+        </section>
+
+        <!-- GALERÍA -->
+        
+        <section id="galeria" class="gallery">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">NUESTRO ESPACIO</p>
+                <h2>Una experiencia para disfrutar.</h2>
+                <p class="section-description">
+                    Cada detalle está pensado para disfrutar
+                    de la buena comida y los buenos momentos.
+                </p>
+
+            </div>
+
+            <div class="gallery-grid">
+                <img
+                    src="assets/images/gallery-1.jpg"
+                    alt="Platillo mediterráneo servido en Casa Oliva"
+                    loading="lazy">
+
+                <img
+                    src="assets/images/gallery-2.jpg"
+                    alt="Ambiente interior del restaurante"
+                    loading="lazy">
+                <img
+                    src="assets/images/gallery-3.jpg"
+                    alt="Ingredientes frescos de cocina mediterránea"
+                    loading="lazy">
+
+            </div>
+
+        </section>
+
+
+        <section id="contacto" class="contact">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">TE ESPERAMOS</p>
+                
+                <h2>Tu próxima mesa está aquí.</h2>
+                
+                <p class="section-description">
+                    Nos encantará recibirte y compartir
+                    contigo una experiencia especial.
+                </p>
+
+            </div>
+
+            <div class="contact-container">
+
+                <!-- INFORMACIÓN DEL RESTAURANTE -->
+                <div class="contact-info">
+
+                    <div class="info-item">
+
+                        <h3>Visítanos</h3>
+                        <p>
+                           Dirección de demostración<br>
+                           Monterrey, Nuevo León, México
+                        </p>
+
+                    </div>
+
+                    <div class="info-item">
+                        
+                        <h3>Horario</h3>
+                        <p>
+                           Martes a domingo<br>
+                           13:00 – 22:00
+                        </p>
+                        <p>
+                           Lunes: Cerrado
+                        </p>
+
+                    </div>
+
+                    <div class="info-item">
+
+                        <h3>Contacto</h3>
+                        <p>contacto@casaoliva.example</p>
+                        <p>+52 81 0000 0000 (demostración)</p>
+
+                    </div>
+
+                    <div class="map-container">
+
+                        <iframe src="https://maps.google.com/maps?q=Monterrey%2C%20Nuevo%20Le%C3%B3n%2C%20M%C3%A9xico&output=embed" width="100%" height="350" style="border:0;" loading="lazy" title="Mapa de referencia de Monterrey" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        
+                    </div>
+
+
+                </div>
+
+                <!-- FORMULARIO -->
+                <form id="contact-form" class="contact-form">
+
+                    <h3>Envíanos un mensaje</h3>
+                    <label for="name">Nombre</label>                    
+                    <input type="text" id="name" name="name" placeholder="Tu nombre" required>                    
+                    <label for="email">Correo electrónico</label>                    
+                    <input type="email" id="email" name="email" placeholder="tu@correo.com" required>                    
+                    <label for="message">Mensaje</label>
+                    
+                    <textarea id="message" name="message" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+                    
+                    <button type="submit" class="btn-primary">ENVIAR MENSAJE</button>
+
+                    <p id="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <p>© 2026 Casa Oliva. Proyecto conceptual.</p>
+    </footer>
+   
+    <!-- BOTÓN FLOTANTE WHATSAPP -->
+
+        <a href="https://wa.me/528100000000?text=Hola%2C%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20Casa%20Oliva." class="whatsapp-button" target="_blank" rel="noopener noreferrer" aria-label="Contactar a Casa Oliva por WhatsApp">WhatsApp</a>
+ 
+</body>
+</html>

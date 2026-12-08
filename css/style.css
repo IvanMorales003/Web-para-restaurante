@@ -42,24 +42,6 @@ h1, h2, h3 {
     font-family: 'Playfair Display', serif;
 }
 
-/* SECCIÓN NOSOTROS */
-
-.about {
-    background-color: var(--cream);
-    padding: 120px 10%;
-}
-
-.about h2 {
-    font-size: clamp(36px, 5vw, 55px);
-    margin-bottom: 25px;
-}
-
-.about > p:last-child {
-    color: #66685F;
-    font-size: 16px;
-    line-height: 1.9;
-}
-
 /* DETALLES VISUALES */
 
 .about .eyebrow,
@@ -225,6 +207,24 @@ h1, h2, h3 {
 .about > p:last-child {
     max-width: 600px;
     margin: auto;
+}
+
+/* SECCIÓN NOSOTROS */
+
+.about {
+    background-color: var(--cream);
+    padding: 120px 10%;
+}
+
+.about h2 {
+    font-size: clamp(36px, 5vw, 55px);
+    margin-bottom: 25px;
+}
+
+.about > p:last-child {
+    color: #66685F;
+    font-size: 16px;
+    line-height: 1.9;
 }
 
 /* PIE DE PÁGINA */

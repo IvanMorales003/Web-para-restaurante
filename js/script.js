@@ -1,9 +1,9 @@
 
-// Seleccionar elementos del menú
+// SELECCIONAR ELEMENTS DEL MENU
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
-// Abrir y cerrar el menú
+// ABRIR Y CERRAR EL MENU
 menuToggle.addEventListener("click", () => {
 
     navLinks.classList.toggle("active");
@@ -20,7 +20,7 @@ menuToggle.addEventListener("click", () => {
     menuToggle.textContent = isOpen ? "✕" : "☰";
 });
 
-// Cerrar menú al seleccionar una sección
+// CERRAR EL MENU AL SELECCIONAR UNA SECCION
 document.querySelectorAll(".nav-links a").forEach(link => {
 
     link.addEventListener("click", () => {
@@ -107,20 +107,20 @@ dishes.forEach(dish => {
 const contactForm = document.querySelector("#contact-form");
 const formStatus = document.querySelector("#form-status");
 
-// Número de demostración de Casa Oliva
-// Sustituir por el número real del cliente
+// NUMERO DE DEMOSTRACION CASA OLIVA
+// ** Nota: Cambiar el número de WhatsApp a uno real para producción. **
 const whatsappNumber = "528100000000";
 
 contactForm.addEventListener("submit", function(event) {
 
     event.preventDefault();
 
-    // Obtener los valores del formulario
+    // OBTENER LOS VALORES DEL FORMULARIO
     const name = document.querySelector("#name").value.trim();
     const email = document.querySelector("#email").value.trim();
     const message = document.querySelector("#message").value.trim();
 
-    // Preparar el mensaje
+    // PREPARAR EL MENSAJE PARA WHATSAPP
     const whatsappMessage = `
 Hola, soy ${name}.
 
@@ -132,18 +132,18 @@ ${message}
 Me gustaría contactar con Casa Oliva.
     `;
 
-    // Codificar el mensaje para una URL
+    // CODIFICAR EL MENSAJE PARA URL
     const encodedMessage = encodeURIComponent(whatsappMessage);
 
-    // Construir el enlace
+    // CONSTRUIR EL ENLACE DE WHATSAPP
     const whatsappURL =
         `https://wa.me/${whatsappNumber}?text=${encodedMessage}`;
 
-    // Mostrar confirmación
+    // MOSTRAR CONFIRMACIÓN
     formStatus.textContent =
         "Abriendo WhatsApp para continuar con tu mensaje...";
 
-    // Abrir WhatsApp
+    // ABRIR WHATSAPP
     window.open(whatsappURL, "_blank", "noopener,noreferrer");
 
 });

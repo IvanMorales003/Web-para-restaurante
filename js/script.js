@@ -1,5 +1,5 @@
 
-// SELECCIONAR ELEMENTS DEL MENU
+// SELECCIONAR ELEMENTOS DEL MENU
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 

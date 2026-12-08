@@ -319,6 +319,7 @@ h1, h2, h3 {
     background-color: var(--cream);
     overflow: hidden;
     transition: transform 0.3s ease;
+    cursor: pointer;
 }
 
 .dish-card:hover {
